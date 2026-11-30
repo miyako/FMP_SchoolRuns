@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="messages" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="App_Title" resname="App_Title">
+				<source>Kindergarten Attendance</source>
+				<target>Kindergarten Attendance</target>
+			</trans-unit>
+			<trans-unit id="Home_Status" resname="Home_Status">
+				<source>Children: {1} / Classes: {2} / Records: {3}</source>
+				<target>Children: {1} / Classes: {2} / Records: {3}</target>
+			</trans-unit>
+			<trans-unit id="Home_CardChildren_Title" resname="Home_CardChildren_Title">
+				<source>Children &amp; Classes</source>
+				<target>Children &amp; Classes</target>
+			</trans-unit>
+			<trans-unit id="Home_CardChildren_Desc" resname="Home_CardChildren_Desc">
+				<source>Register children and classes.</source>
+				<target>Register children and classes.</target>
+			</trans-unit>
+			<trans-unit id="Home_CardAttendance_Title" resname="Home_CardAttendance_Title">
+				<source>Attendance</source>
+				<target>Attendance</target>
+			</trans-unit>
+			<trans-unit id="Home_CardAttendance_Desc" resname="Home_CardAttendance_Desc">
+				<source>Register daily arrivals and departures.</source>
+				<target>Register daily arrivals and departures.</target>
+			</trans-unit>
+			<trans-unit id="Home_CardPickup_Title" resname="Home_CardPickup_Title">
+				<source>Pickup Defaults</source>
+				<target>Pickup Defaults</target>
+			</trans-unit>
+			<trans-unit id="Home_CardPickup_Desc" resname="Home_CardPickup_Desc">
+				<source>Set who usually picks the child up and when.</source>
+				<target>Set who usually picks the child up and when.</target>
+			</trans-unit>
+			<trans-unit id="Title_Children" resname="Title_Children">
+				<source>Children</source>
+				<target>Children</target>
+			</trans-unit>
+			<trans-unit id="Title_Classes" resname="Title_Classes">
+				<source>Classes</source>
+				<target>Classes</target>
+			</trans-unit>
+			<trans-unit id="Title_ChildDetail" resname="Title_ChildDetail">
+				<source>Child Detail</source>
+				<target>Child Detail</target>
+			</trans-unit>
+			<trans-unit id="Title_ClassDetail" resname="Title_ClassDetail">
+				<source>Class Detail</source>
+				<target>Class Detail</target>
+			</trans-unit>
+			<trans-unit id="Title_Attendance" resname="Title_Attendance">
+				<source>Attendance</source>
+				<target>Attendance</target>
+			</trans-unit>
+			<trans-unit id="Title_AttendanceDetail" resname="Title_AttendanceDetail">
+				<source>Attendance Record</source>
+				<target>Attendance Record</target>
+			</trans-unit>
+			<trans-unit id="Title_PickupDefaults" resname="Title_PickupDefaults">
+				<source>Pickup Defaults</source>
+				<target>Pickup Defaults</target>
+			</trans-unit>
+			<trans-unit id="Status_Count" resname="Status_Count">
+				<source>{1} records</source>
+				<target>{1} records</target>
+			</trans-unit>
+			<trans-unit id="Audit_Line" resname="Audit_Line">
+				<source>Created: {1} / Updated: {2}</source>
+				<target>Created: {1} / Updated: {2}</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Unset" resname="Pickup_Unset">
+				<source>Pickup not set</source>
+				<target>Pickup not set</target>
+			</trans-unit>
+			<trans-unit id="Pickup_TimeHeader" resname="Pickup_TimeHeader">
+				<source>Pickup time</source>
+				<target>Pickup time</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Hour" resname="Pickup_Hour">
+				<source>Hour</source>
+				<target>Hour</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Minute" resname="Pickup_Minute">
+				<source>Minute</source>
+				<target>Minute</target>
+			</trans-unit>
+			<trans-unit id="Pickup_HourSuffix" resname="Pickup_HourSuffix">
+				<source></source>
+				<target></target>
+			</trans-unit>
+			<trans-unit id="Pickup_MinuteSuffix" resname="Pickup_MinuteSuffix">
+				<source></source>
+				<target></target>
+			</trans-unit>
+			<trans-unit id="Pickup_PersonHeader" resname="Pickup_PersonHeader">
+				<source>Person picking up</source>
+				<target>Person picking up</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Mother" resname="Pickup_Mother">
+				<source>Mother</source>
+				<target>Mother</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Father" resname="Pickup_Father">
+				<source>Father</source>
+				<target>Father</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Grandfather" resname="Pickup_Grandfather">
+				<source>Grandfather</source>
+				<target>Grandfather</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Grandmother" resname="Pickup_Grandmother">
+				<source>Grandmother</source>
+				<target>Grandmother</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Other" resname="Pickup_Other">
+				<source>Other</source>
+				<target>Other</target>
+			</trans-unit>
+			<trans-unit id="Status_Present" resname="Status_Present">
+				<source>Present</source>
+				<target>Present</target>
+			</trans-unit>
+			<trans-unit id="Status_Absent" resname="Status_Absent">
+				<source>Absent</source>
+				<target>Absent</target>
+			</trans-unit>
+			<trans-unit id="Status_Late" resname="Status_Late">
+				<source>Late</source>
+				<target>Late</target>
+			</trans-unit>
+			<trans-unit id="Status_EarlyLeave" resname="Status_EarlyLeave">
+				<source>Early leave</source>
+				<target>Early leave</target>
+			</trans-unit>
+			<trans-unit id="Condition_good" resname="Condition_good">
+				<source>Good</source>
+				<target>Good</target>
+			</trans-unit>
+			<trans-unit id="Condition_normal" resname="Condition_normal">
+				<source>Normal</source>
+				<target>Normal</target>
+			</trans-unit>
+			<trans-unit id="Condition_poor" resname="Condition_poor">
+				<source>Poor</source>
+				<target>Poor</target>
+			</trans-unit>
+			<trans-unit id="YesNo_yes" resname="YesNo_yes">
+				<source>Yes</source>
+				<target>Yes</target>
+			</trans-unit>
+			<trans-unit id="YesNo_no" resname="YesNo_no">
+				<source>No</source>
+				<target>No</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectChild" resname="Alert_SelectChild">
+				<source>Select a child.</source>
+				<target>Select a child.</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectClass" resname="Alert_SelectClass">
+				<source>Select a class.</source>
+				<target>Select a class.</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectRecord" resname="Alert_SelectRecord">
+				<source>Select a record.</source>
+				<target>Select a record.</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteChild" resname="Alert_DeleteChild">
+				<source>Delete {1}?</source>
+				<target>Delete {1}?</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteClass" resname="Alert_DeleteClass">
+				<source>Delete class {1}?</source>
+				<target>Delete class {1}?</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteRecord" resname="Alert_DeleteRecord">
+				<source>Delete the record of {1}?</source>
+				<target>Delete the record of {1}?</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteFailed" resname="Alert_DeleteFailed">
+				<source>Delete failed: </source>
+				<target>Delete failed: </target>
+			</trans-unit>
+			<trans-unit id="Alert_SaveFailed" resname="Alert_SaveFailed">
+				<source>Save failed: </source>
+				<target>Save failed: </target>
+			</trans-unit>
+			<trans-unit id="Alert_SeedFailed" resname="Alert_SeedFailed">
+				<source>Sample data could not be written: </source>
+				<target>Sample data could not be written: </target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

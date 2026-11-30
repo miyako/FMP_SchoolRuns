@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="buttons" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Button_Go" resname="Button_Go">
+				<source>Open</source>
+				<target>Open</target>
+			</trans-unit>
+			<trans-unit id="Button_Search" resname="Button_Search">
+				<source>Search</source>
+				<target>Search</target>
+			</trans-unit>
+			<trans-unit id="Button_ShowAll" resname="Button_ShowAll">
+				<source>Show all</source>
+				<target>Show all</target>
+			</trans-unit>
+			<trans-unit id="Button_New" resname="Button_New">
+				<source>New</source>
+				<target>New</target>
+			</trans-unit>
+			<trans-unit id="Button_Edit" resname="Button_Edit">
+				<source>Edit</source>
+				<target>Edit</target>
+			</trans-unit>
+			<trans-unit id="Button_Delete" resname="Button_Delete">
+				<source>Delete</source>
+				<target>Delete</target>
+			</trans-unit>
+			<trans-unit id="Button_Cancel" resname="Button_Cancel">
+				<source>Cancel</source>
+				<target>Cancel</target>
+			</trans-unit>
+			<trans-unit id="Button_Accept" resname="Button_Accept">
+				<source>OK</source>
+				<target>OK</target>
+			</trans-unit>
+			<trans-unit id="Button_Register" resname="Button_Register">
+				<source>Register</source>
+				<target>Register</target>
+			</trans-unit>
+			<trans-unit id="Button_Refresh" resname="Button_Refresh">
+				<source>Refresh</source>
+				<target>Refresh</target>
+			</trans-unit>
+			<trans-unit id="Button_NewRecord" resname="Button_NewRecord">
+				<source>New record</source>
+				<target>New record</target>
+			</trans-unit>
+			<trans-unit id="Button_Pickup" resname="Button_Pickup">
+				<source>Pickup defaults</source>
+				<target>Pickup defaults</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

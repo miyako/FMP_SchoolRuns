@@ -1,0 +1,287 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 720,
+	"windowMinHeight": 500,
+	"windowMaxWidth": 720,
+	"windowMaxHeight": 500,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Title_Attendance",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"titleText": {
+					"type": "text",
+					"class": "header",
+					"top": 14,
+					"left": 20,
+					"width": 400,
+					"height": 24,
+					"text": ":xliff:Title_Attendance"
+				},
+				"lblDate": {
+					"type": "text",
+					"class": "label",
+					"top": 52,
+					"left": 20,
+					"width": 60,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Date"
+				},
+				"inpDate": {
+					"type": "input",
+					"dataSource": "Form.date",
+					"dataSourceTypeHint": "date",
+					"dateFormat": "systemShort",
+					"top": 48,
+					"left": 84,
+					"width": 130,
+					"height": 24
+				},
+				"lblClass": {
+					"type": "text",
+					"class": "label",
+					"top": 52,
+					"left": 230,
+					"width": 50,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Class"
+				},
+				"ddClass": {
+					"type": "dropdown",
+					"dataSource": "Form.classFilter",
+					"dataSourceTypeHint": "object",
+					"top": 48,
+					"left": 284,
+					"width": 130,
+					"height": 24,
+					"method": "ObjectMethods/ddClass.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnRefresh": {
+					"type": "button",
+					"top": 46,
+					"left": 430,
+					"width": 100,
+					"height": 28,
+					"text": ":xliff:Button_Refresh",
+					"method": "ObjectMethods/btnRefresh.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"lblChild": {
+					"type": "text",
+					"class": "label",
+					"top": 90,
+					"left": 20,
+					"width": 50,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ChildName"
+				},
+				"ddChild": {
+					"type": "dropdown",
+					"dataSource": "Form.childSel",
+					"dataSourceTypeHint": "object",
+					"top": 86,
+					"left": 74,
+					"width": 250,
+					"height": 24,
+					"method": "ObjectMethods/ddChild.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnNew": {
+					"type": "button",
+					"top": 84,
+					"left": 336,
+					"width": 110,
+					"height": 28,
+					"text": ":xliff:Button_NewRecord",
+					"method": "ObjectMethods/btnNew.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnEdit": {
+					"type": "button",
+					"top": 84,
+					"left": 454,
+					"width": 110,
+					"height": 28,
+					"text": ":xliff:Button_Edit",
+					"method": "ObjectMethods/btnEdit.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnDelete": {
+					"type": "button",
+					"top": 84,
+					"left": 572,
+					"width": 110,
+					"height": 28,
+					"text": ":xliff:Button_Delete",
+					"method": "ObjectMethods/btnDelete.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"lbRecords": {
+					"type": "listbox",
+					"dataSource": "Form.records",
+					"currentItemSource": "Form.currentRecord",
+					"resizingMode": "legacy",
+					"top": 124,
+					"left": 20,
+					"width": 680,
+					"height": 300,
+					"method": "ObjectMethods/lbRecords.4dm",
+					"events": [
+						"onDoubleClick"
+					],
+					"columns": [
+						{
+							"name": "colChild",
+							"dataSource": "This.child.childName",
+							"width": 130,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrChild",
+								"text": ":xliff:Field_ChildName"
+							},
+							"footer": {
+								"name": "ftrChild",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colStatus",
+							"dataSource": "This.statusLabel",
+							"width": 70,
+							"minWidth": 50,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrStatus",
+								"text": ":xliff:Field_Status"
+							},
+							"footer": {
+								"name": "ftrStatus",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colArrival",
+							"dataSource": "This.arrivalLabel",
+							"width": 90,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrArrival",
+								"text": ":xliff:Field_ArrivalTime"
+							},
+							"footer": {
+								"name": "ftrArrival",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colDeparture",
+							"dataSource": "This.departureLabel",
+							"width": 90,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrDeparture",
+								"text": ":xliff:Field_DepartureTime"
+							},
+							"footer": {
+								"name": "ftrDeparture",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colCondition",
+							"dataSource": "This.conditionLabel",
+							"width": 70,
+							"minWidth": 50,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrCondition",
+								"text": ":xliff:Field_Condition"
+							},
+							"footer": {
+								"name": "ftrCondition",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colTemperature",
+							"dataSource": "This.temperature",
+							"width": 70,
+							"minWidth": 50,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrTemperature",
+								"text": ":xliff:Field_Temperature"
+							},
+							"footer": {
+								"name": "ftrTemperature",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colPickup",
+							"dataSource": "This.pickupPlannedLabel",
+							"width": 160,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPickup",
+								"text": ":xliff:Field_PickupPlanned"
+							},
+							"footer": {
+								"name": "ftrPickup",
+								"truncateMode": "none"
+							}
+						}
+					],
+					"listboxType": "collection"
+				},
+				"statusText": {
+					"type": "input",
+					"dataSource": "Form.statusText",
+					"dataSourceTypeHint": "text",
+					"class": "status",
+					"top": 466,
+					"left": 20,
+					"width": 680,
+					"height": 18,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				}
+			}
+		}
+	]
+}

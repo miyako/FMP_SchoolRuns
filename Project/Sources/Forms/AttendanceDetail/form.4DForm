@@ -1,0 +1,353 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 660,
+	"windowMinHeight": 690,
+	"windowMaxWidth": 660,
+	"windowMaxHeight": 690,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Title_AttendanceDetail",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"lblChild": {
+					"type": "text",
+					"class": "label",
+					"top": 20,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ChildName"
+				},
+				"inpChild": {
+					"type": "input",
+					"dataSource": "Form.entity.child.childName",
+					"dataSourceTypeHint": "text",
+					"top": 18,
+					"left": 140,
+					"width": 240,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"lblDate": {
+					"type": "text",
+					"class": "label",
+					"top": 52,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Date"
+				},
+				"inpDate": {
+					"type": "input",
+					"dataSource": "Form.entity.attendanceDate",
+					"dataSourceTypeHint": "date",
+					"dateFormat": "systemShort",
+					"top": 50,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"sectionStatus": {
+					"type": "text",
+					"class": "section",
+					"top": 88,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_Status"
+				},
+				"chkPresent": {
+					"type": "checkbox",
+					"text": ":xliff:Status_Present",
+					"dataSource": "Form.entity.flagPresent",
+					"top": 118,
+					"left": 140,
+					"width": 120,
+					"height": 20
+				},
+				"chkAbsent": {
+					"type": "checkbox",
+					"text": ":xliff:Status_Absent",
+					"dataSource": "Form.entity.flagAbsent",
+					"top": 146,
+					"left": 140,
+					"width": 120,
+					"height": 20
+				},
+				"chkLate": {
+					"type": "checkbox",
+					"text": ":xliff:Status_Late",
+					"dataSource": "Form.entity.flagLate",
+					"top": 174,
+					"left": 140,
+					"width": 120,
+					"height": 20
+				},
+				"chkEarly": {
+					"type": "checkbox",
+					"text": ":xliff:Status_EarlyLeave",
+					"dataSource": "Form.entity.flagEarlyLeave",
+					"top": 202,
+					"left": 140,
+					"width": 120,
+					"height": 20
+				},
+				"sectionTimes": {
+					"type": "text",
+					"class": "section",
+					"top": 236,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_Times"
+				},
+				"lblArrival": {
+					"type": "text",
+					"class": "label",
+					"top": 266,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ArrivalTime"
+				},
+				"inpArrival": {
+					"type": "input",
+					"dataSource": "Form.entity.arrivalTime",
+					"dataSourceTypeHint": "time",
+					"timeFormat": "hh_mm_ss blankIfNull",
+					"top": 264,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"lblDeparture": {
+					"type": "text",
+					"class": "label",
+					"top": 298,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_DepartureTime"
+				},
+				"inpDeparture": {
+					"type": "input",
+					"dataSource": "Form.entity.departureTime",
+					"dataSourceTypeHint": "time",
+					"timeFormat": "hh_mm_ss blankIfNull",
+					"top": 296,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"sectionHealth": {
+					"type": "text",
+					"class": "section",
+					"top": 330,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_Health"
+				},
+				"lblCondition": {
+					"type": "text",
+					"class": "label",
+					"top": 360,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Condition"
+				},
+				"ddCondition": {
+					"type": "dropdown",
+					"dataSource": "Form.condSel",
+					"dataSourceTypeHint": "object",
+					"top": 356,
+					"left": 140,
+					"width": 140,
+					"height": 24
+				},
+				"lblTemperature": {
+					"type": "text",
+					"class": "label",
+					"top": 392,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Temperature"
+				},
+				"inpTemperature": {
+					"type": "input",
+					"dataSource": "Form.entity.temperature",
+					"dataSourceTypeHint": "real",
+					"numberFormat": "0.0",
+					"top": 388,
+					"left": 140,
+					"width": 100,
+					"height": 24
+				},
+				"lblBreakfast": {
+					"type": "text",
+					"class": "label",
+					"top": 424,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Breakfast"
+				},
+				"ddBreakfast": {
+					"type": "dropdown",
+					"dataSource": "Form.breakSel",
+					"dataSourceTypeHint": "object",
+					"top": 420,
+					"left": 140,
+					"width": 140,
+					"height": 24
+				},
+				"lblBowel": {
+					"type": "text",
+					"class": "label",
+					"top": 456,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_BowelMovement"
+				},
+				"ddBowel": {
+					"type": "dropdown",
+					"dataSource": "Form.bowelSel",
+					"dataSourceTypeHint": "object",
+					"top": 452,
+					"left": 140,
+					"width": 140,
+					"height": 24
+				},
+				"sectionPickup": {
+					"type": "text",
+					"class": "section",
+					"top": 490,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_PickupPlanned"
+				},
+				"lblPickupPerson": {
+					"type": "text",
+					"class": "label",
+					"top": 520,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_PickupPerson"
+				},
+				"inpPickupPerson": {
+					"type": "input",
+					"dataSource": "Form.entity.pickupPersonPlanned",
+					"dataSourceTypeHint": "text",
+					"top": 518,
+					"left": 140,
+					"width": 200,
+					"height": 24
+				},
+				"lblPickupTime": {
+					"type": "text",
+					"class": "label",
+					"top": 552,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_PickupTime"
+				},
+				"inpPickupTime": {
+					"type": "input",
+					"dataSource": "Form.entity.pickupTimePlanned",
+					"dataSourceTypeHint": "time",
+					"timeFormat": "hh_mm_ss blankIfNull",
+					"top": 550,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"lblNotes": {
+					"type": "text",
+					"class": "label",
+					"top": 588,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "top",
+					"text": ":xliff:Field_Notes"
+				},
+				"inpNotes": {
+					"type": "input",
+					"dataSource": "Form.entity.notes",
+					"dataSourceTypeHint": "text",
+					"top": 586,
+					"left": 140,
+					"width": 500,
+					"height": 48
+				},
+				"auditText": {
+					"type": "input",
+					"dataSource": "Form.auditText",
+					"dataSourceTypeHint": "text",
+					"top": 644,
+					"left": 20,
+					"width": 420,
+					"height": 18,
+					"fontSize": 11,
+					"stroke": "#888888",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"btnCancel": {
+					"type": "button",
+					"top": 640,
+					"left": 460,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Cancel",
+					"action": "cancel"
+				},
+				"btnAccept": {
+					"type": "button",
+					"top": 640,
+					"left": 558,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Accept",
+					"method": "ObjectMethods/btnAccept.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}

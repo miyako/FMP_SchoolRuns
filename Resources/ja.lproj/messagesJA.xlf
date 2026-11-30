@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="messages" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="App_Title" resname="App_Title">
+				<source>Kindergarten Attendance</source>
+				<target>登降園管理システム</target>
+			</trans-unit>
+			<trans-unit id="Home_Status" resname="Home_Status">
+				<source>Children: {1} / Classes: {2} / Records: {3}</source>
+				<target>園児: {1}件 / クラス: {2}件 / 記録: {3}件</target>
+			</trans-unit>
+			<trans-unit id="Home_CardChildren_Title" resname="Home_CardChildren_Title">
+				<source>Children &amp; Classes</source>
+				<target>園児・クラス管理</target>
+			</trans-unit>
+			<trans-unit id="Home_CardChildren_Desc" resname="Home_CardChildren_Desc">
+				<source>Register children and classes.</source>
+				<target>園児とクラスを登録します。</target>
+			</trans-unit>
+			<trans-unit id="Home_CardAttendance_Title" resname="Home_CardAttendance_Title">
+				<source>Attendance</source>
+				<target>登降園記録</target>
+			</trans-unit>
+			<trans-unit id="Home_CardAttendance_Desc" resname="Home_CardAttendance_Desc">
+				<source>Register daily arrivals and departures.</source>
+				<target>毎日の登園・退園を記録します。</target>
+			</trans-unit>
+			<trans-unit id="Home_CardPickup_Title" resname="Home_CardPickup_Title">
+				<source>Pickup Defaults</source>
+				<target>お迎え情報</target>
+			</trans-unit>
+			<trans-unit id="Home_CardPickup_Desc" resname="Home_CardPickup_Desc">
+				<source>Set who usually picks the child up and when.</source>
+				<target>いつものお迎えの人と時間を登録します。</target>
+			</trans-unit>
+			<trans-unit id="Title_Children" resname="Title_Children">
+				<source>Children</source>
+				<target>園児マスタ</target>
+			</trans-unit>
+			<trans-unit id="Title_Classes" resname="Title_Classes">
+				<source>Classes</source>
+				<target>クラスマスタ</target>
+			</trans-unit>
+			<trans-unit id="Title_ChildDetail" resname="Title_ChildDetail">
+				<source>Child Detail</source>
+				<target>園児詳細</target>
+			</trans-unit>
+			<trans-unit id="Title_ClassDetail" resname="Title_ClassDetail">
+				<source>Class Detail</source>
+				<target>クラス詳細</target>
+			</trans-unit>
+			<trans-unit id="Title_Attendance" resname="Title_Attendance">
+				<source>Attendance</source>
+				<target>登降園履歴</target>
+			</trans-unit>
+			<trans-unit id="Title_AttendanceDetail" resname="Title_AttendanceDetail">
+				<source>Attendance Record</source>
+				<target>登降園記録</target>
+			</trans-unit>
+			<trans-unit id="Title_PickupDefaults" resname="Title_PickupDefaults">
+				<source>Pickup Defaults</source>
+				<target>お迎えの時間</target>
+			</trans-unit>
+			<trans-unit id="Status_Count" resname="Status_Count">
+				<source>{1} records</source>
+				<target>{1}件</target>
+			</trans-unit>
+			<trans-unit id="Audit_Line" resname="Audit_Line">
+				<source>Created: {1} / Updated: {2}</source>
+				<target>作成: {1} / 修正: {2}</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Unset" resname="Pickup_Unset">
+				<source>Pickup not set</source>
+				<target>お迎え情報未設定</target>
+			</trans-unit>
+			<trans-unit id="Pickup_TimeHeader" resname="Pickup_TimeHeader">
+				<source>Pickup time</source>
+				<target>お迎えの時間</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Hour" resname="Pickup_Hour">
+				<source>Hour</source>
+				<target>時</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Minute" resname="Pickup_Minute">
+				<source>Minute</source>
+				<target>分</target>
+			</trans-unit>
+			<trans-unit id="Pickup_HourSuffix" resname="Pickup_HourSuffix">
+				<source></source>
+				<target>時</target>
+			</trans-unit>
+			<trans-unit id="Pickup_MinuteSuffix" resname="Pickup_MinuteSuffix">
+				<source></source>
+				<target>分</target>
+			</trans-unit>
+			<trans-unit id="Pickup_PersonHeader" resname="Pickup_PersonHeader">
+				<source>Person picking up</source>
+				<target>お迎えにくる人</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Mother" resname="Pickup_Mother">
+				<source>Mother</source>
+				<target>お母さん</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Father" resname="Pickup_Father">
+				<source>Father</source>
+				<target>お父さん</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Grandfather" resname="Pickup_Grandfather">
+				<source>Grandfather</source>
+				<target>おじいちゃん</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Grandmother" resname="Pickup_Grandmother">
+				<source>Grandmother</source>
+				<target>おばあちゃん</target>
+			</trans-unit>
+			<trans-unit id="Pickup_Other" resname="Pickup_Other">
+				<source>Other</source>
+				<target>その他</target>
+			</trans-unit>
+			<trans-unit id="Status_Present" resname="Status_Present">
+				<source>Present</source>
+				<target>出</target>
+			</trans-unit>
+			<trans-unit id="Status_Absent" resname="Status_Absent">
+				<source>Absent</source>
+				<target>欠</target>
+			</trans-unit>
+			<trans-unit id="Status_Late" resname="Status_Late">
+				<source>Late</source>
+				<target>遅</target>
+			</trans-unit>
+			<trans-unit id="Status_EarlyLeave" resname="Status_EarlyLeave">
+				<source>Early leave</source>
+				<target>早</target>
+			</trans-unit>
+			<trans-unit id="Condition_good" resname="Condition_good">
+				<source>Good</source>
+				<target>良い</target>
+			</trans-unit>
+			<trans-unit id="Condition_normal" resname="Condition_normal">
+				<source>Normal</source>
+				<target>普通</target>
+			</trans-unit>
+			<trans-unit id="Condition_poor" resname="Condition_poor">
+				<source>Poor</source>
+				<target>悪い</target>
+			</trans-unit>
+			<trans-unit id="YesNo_yes" resname="YesNo_yes">
+				<source>Yes</source>
+				<target>あり</target>
+			</trans-unit>
+			<trans-unit id="YesNo_no" resname="YesNo_no">
+				<source>No</source>
+				<target>なし</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectChild" resname="Alert_SelectChild">
+				<source>Select a child.</source>
+				<target>園児を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectClass" resname="Alert_SelectClass">
+				<source>Select a class.</source>
+				<target>クラスを選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_SelectRecord" resname="Alert_SelectRecord">
+				<source>Select a record.</source>
+				<target>記録を選択してください。</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteChild" resname="Alert_DeleteChild">
+				<source>Delete {1}?</source>
+				<target>{1} を削除しますか？</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteClass" resname="Alert_DeleteClass">
+				<source>Delete class {1}?</source>
+				<target>クラス {1} を削除しますか？</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteRecord" resname="Alert_DeleteRecord">
+				<source>Delete the record of {1}?</source>
+				<target>{1} さんの記録を削除しますか？</target>
+			</trans-unit>
+			<trans-unit id="Alert_DeleteFailed" resname="Alert_DeleteFailed">
+				<source>Delete failed: </source>
+				<target>削除できません: </target>
+			</trans-unit>
+			<trans-unit id="Alert_SaveFailed" resname="Alert_SaveFailed">
+				<source>Save failed: </source>
+				<target>保存できません: </target>
+			</trans-unit>
+			<trans-unit id="Alert_SeedFailed" resname="Alert_SeedFailed">
+				<source>Sample data could not be written: </source>
+				<target>サンプルデータを登録できません: </target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

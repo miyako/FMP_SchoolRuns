@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="sections" source-language="en" target-language="ja">
+		<body>
+			<trans-unit id="Section_Child" resname="Section_Child">
+				<source>Child</source>
+				<target>園児</target>
+			</trans-unit>
+			<trans-unit id="Section_Guardians" resname="Section_Guardians">
+				<source>Guardians</source>
+				<target>保護者</target>
+			</trans-unit>
+			<trans-unit id="Section_Pickup" resname="Section_Pickup">
+				<source>Pickup defaults</source>
+				<target>お迎え情報</target>
+			</trans-unit>
+			<trans-unit id="Section_Status" resname="Section_Status">
+				<source>Attendance</source>
+				<target>出欠</target>
+			</trans-unit>
+			<trans-unit id="Section_Times" resname="Section_Times">
+				<source>Times</source>
+				<target>時間</target>
+			</trans-unit>
+			<trans-unit id="Section_Health" resname="Section_Health">
+				<source>Health</source>
+				<target>健康</target>
+			</trans-unit>
+			<trans-unit id="Section_PickupPlanned" resname="Section_PickupPlanned">
+				<source>Planned pickup</source>
+				<target>お迎え予定</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

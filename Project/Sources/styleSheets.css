@@ -1,0 +1,107 @@
+/*
+	FMP_SchoolRuns form stylesheets
+	Shared classes for labels, section headers, status lines and buttons.
+	Port of the Claris FileMaker sample 幼稚園登降園管理システム (0136).
+*/
+
+.label {
+	font-size: 13px;
+	color: #444444;
+}
+
+.title {
+	font-size: 26px;
+	font-weight: bold;
+	color: #2e7d4f;
+	text-align: center;
+}
+
+.status {
+	font-size: 12px;
+	color: #666666;
+	text-align: center;
+}
+
+.primary {
+	font-size: 15px;
+	font-weight: bold;
+}
+
+.header {
+	font-size: 18px;
+	font-weight: bold;
+	color: #2e7d4f;
+}
+
+.section {
+	font-size: 14px;
+	font-weight: bold;
+	color: #2e7d4f;
+}
+
+.cardTitle {
+	font-size: 15px;
+	font-weight: bold;
+	color: #2e7d4f;
+}
+
+.cardDesc {
+	font-size: 12px;
+	color: #555555;
+}
+
+.nurseryName {
+	font-size: 16px;
+	font-weight: bold;
+	color: #555555;
+	text-align: center;
+}
+
+.today {
+	font-size: 14px;
+	color: #666666;
+	text-align: center;
+}
+
+.bigValue {
+	font-size: 20px;
+	font-weight: bold;
+	color: #333333;
+	text-align: center;
+}
+
+button.default {
+	font-size: 13px;
+}
+
+button.primary {
+	font-size: 15px;
+	font-weight: bold;
+}
+
+@media (prefers-color-scheme: dark) {
+	.label {
+		color: #cccccc;
+	}
+	.status {
+		color: #999999;
+	}
+	.cardDesc {
+		color: #aaaaaa;
+	}
+	.today {
+		color: #999999;
+	}
+	.bigValue {
+		color: #eeeeee;
+	}
+	.title,
+	.header,
+	.section,
+	.cardTitle {
+		color: #7cc78f;
+	}
+	.nurseryName {
+		color: #bbbbbb;
+	}
+}

@@ -1,0 +1,99 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 480,
+	"windowMinHeight": 220,
+	"windowMaxWidth": 480,
+	"windowMaxHeight": 220,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Title_ClassDetail",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"lblCode": {
+					"type": "text",
+					"class": "label",
+					"top": 20,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ClassCode"
+				},
+				"inpCode": {
+					"type": "input",
+					"dataSource": "Form.entity.classCode",
+					"dataSourceTypeHint": "text",
+					"top": 18,
+					"left": 140,
+					"width": 100,
+					"height": 24
+				},
+				"lblName": {
+					"type": "text",
+					"class": "label",
+					"top": 54,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ClassName"
+				},
+				"inpName": {
+					"type": "input",
+					"dataSource": "Form.entity.className",
+					"dataSourceTypeHint": "text",
+					"top": 52,
+					"left": 140,
+					"width": 300,
+					"height": 24
+				},
+				"auditText": {
+					"type": "input",
+					"dataSource": "Form.auditText",
+					"dataSourceTypeHint": "text",
+					"top": 96,
+					"left": 20,
+					"width": 420,
+					"height": 18,
+					"fontSize": 11,
+					"stroke": "#888888",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"btnCancel": {
+					"type": "button",
+					"top": 156,
+					"left": 260,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Cancel",
+					"action": "cancel"
+				},
+				"btnAccept": {
+					"type": "button",
+					"top": 156,
+					"left": 358,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Accept",
+					"action": "accept"
+				}
+			}
+		}
+	]
+}

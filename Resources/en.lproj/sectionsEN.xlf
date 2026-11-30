@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="sections" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Section_Child" resname="Section_Child">
+				<source>Child</source>
+				<target>Child</target>
+			</trans-unit>
+			<trans-unit id="Section_Guardians" resname="Section_Guardians">
+				<source>Guardians</source>
+				<target>Guardians</target>
+			</trans-unit>
+			<trans-unit id="Section_Pickup" resname="Section_Pickup">
+				<source>Pickup defaults</source>
+				<target>Pickup defaults</target>
+			</trans-unit>
+			<trans-unit id="Section_Status" resname="Section_Status">
+				<source>Attendance</source>
+				<target>Attendance</target>
+			</trans-unit>
+			<trans-unit id="Section_Times" resname="Section_Times">
+				<source>Times</source>
+				<target>Times</target>
+			</trans-unit>
+			<trans-unit id="Section_Health" resname="Section_Health">
+				<source>Health</source>
+				<target>Health</target>
+			</trans-unit>
+			<trans-unit id="Section_PickupPlanned" resname="Section_PickupPlanned">
+				<source>Planned pickup</source>
+				<target>Planned pickup</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

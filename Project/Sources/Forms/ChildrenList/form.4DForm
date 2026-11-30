@@ -1,0 +1,272 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 720,
+	"windowMinHeight": 500,
+	"windowMaxWidth": 720,
+	"windowMaxHeight": 500,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Title_Children",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"titleText": {
+					"type": "text",
+					"class": "header",
+					"top": 14,
+					"left": 20,
+					"width": 400,
+					"height": 24,
+					"text": ":xliff:Title_Children"
+				},
+				"lblSearch": {
+					"type": "text",
+					"class": "label",
+					"top": 52,
+					"left": 20,
+					"width": 60,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Button_Search"
+				},
+				"inpSearch": {
+					"type": "input",
+					"dataSource": "Form.searchText",
+					"dataSourceTypeHint": "text",
+					"top": 50,
+					"left": 84,
+					"width": 220,
+					"height": 24
+				},
+				"btnSearch": {
+					"type": "button",
+					"top": 48,
+					"left": 312,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Search",
+					"method": "ObjectMethods/btnSearch.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnShowAll": {
+					"type": "button",
+					"top": 48,
+					"left": 410,
+					"width": 110,
+					"height": 28,
+					"text": ":xliff:Button_ShowAll",
+					"method": "ObjectMethods/btnShowAll.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"lblClass": {
+					"type": "text",
+					"class": "label",
+					"top": 52,
+					"left": 536,
+					"width": 50,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Class"
+				},
+				"ddClass": {
+					"type": "dropdown",
+					"dataSource": "Form.classFilter",
+					"dataSourceTypeHint": "object",
+					"top": 48,
+					"left": 590,
+					"width": 110,
+					"height": 24,
+					"method": "ObjectMethods/ddClass.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"lbChildren": {
+					"type": "listbox",
+					"dataSource": "Form.children",
+					"currentItemSource": "Form.currentChild",
+					"resizingMode": "legacy",
+					"top": 88,
+					"left": 20,
+					"width": 680,
+					"height": 320,
+					"method": "ObjectMethods/lbChildren.4dm",
+					"events": [
+						"onDoubleClick"
+					],
+					"columns": [
+						{
+							"name": "colCode",
+							"dataSource": "This.childCode",
+							"width": 70,
+							"minWidth": 60,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrCode",
+								"text": ":xliff:Field_ChildCode"
+							},
+							"footer": {
+								"name": "ftrCode",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colName",
+							"dataSource": "This.childName",
+							"width": 160,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrName",
+								"text": ":xliff:Field_ChildName"
+							},
+							"footer": {
+								"name": "ftrName",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colClass",
+							"dataSource": "This.classLabel",
+							"width": 110,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrClass",
+								"text": ":xliff:Field_Class"
+							},
+							"footer": {
+								"name": "ftrClass",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colAge",
+							"dataSource": "This.ageText",
+							"width": 60,
+							"minWidth": 50,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrAge",
+								"text": ":xliff:Field_Age"
+							},
+							"footer": {
+								"name": "ftrAge",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colGender",
+							"dataSource": "This.gender",
+							"width": 60,
+							"minWidth": 50,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrGender",
+								"text": ":xliff:Field_Gender"
+							},
+							"footer": {
+								"name": "ftrGender",
+								"truncateMode": "none"
+							}
+						},
+						{
+							"name": "colPickup",
+							"dataSource": "This.pickupLabel",
+							"width": 180,
+							"minWidth": 120,
+							"truncateMode": "none",
+							"header": {
+								"name": "hdrPickup",
+								"text": ":xliff:Field_PickupPerson"
+							},
+							"footer": {
+								"name": "ftrPickup",
+								"truncateMode": "none"
+							}
+						}
+					],
+					"listboxType": "collection"
+				},
+				"btnNew": {
+					"type": "button",
+					"top": 424,
+					"left": 20,
+					"width": 100,
+					"height": 28,
+					"text": ":xliff:Button_New",
+					"method": "ObjectMethods/btnNew.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnEdit": {
+					"type": "button",
+					"top": 424,
+					"left": 128,
+					"width": 100,
+					"height": 28,
+					"text": ":xliff:Button_Edit",
+					"method": "ObjectMethods/btnEdit.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnDelete": {
+					"type": "button",
+					"top": 424,
+					"left": 236,
+					"width": 100,
+					"height": 28,
+					"text": ":xliff:Button_Delete",
+					"method": "ObjectMethods/btnDelete.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"btnClasses": {
+					"type": "button",
+					"top": 424,
+					"left": 600,
+					"width": 100,
+					"height": 28,
+					"text": ":xliff:Title_Classes",
+					"method": "ObjectMethods/btnClasses.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"statusText": {
+					"type": "input",
+					"dataSource": "Form.statusText",
+					"dataSourceTypeHint": "text",
+					"class": "status",
+					"top": 466,
+					"left": 20,
+					"width": 680,
+					"height": 18,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				}
+			}
+		}
+	]
+}

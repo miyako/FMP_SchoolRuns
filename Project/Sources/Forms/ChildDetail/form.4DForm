@@ -1,0 +1,385 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 660,
+	"windowMinHeight": 640,
+	"windowMaxWidth": 660,
+	"windowMaxHeight": 640,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Title_ChildDetail",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"sectionChild": {
+					"type": "text",
+					"class": "section",
+					"top": 14,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_Child"
+				},
+				"lblCode": {
+					"type": "text",
+					"class": "label",
+					"top": 46,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ChildCode"
+				},
+				"inpCode": {
+					"type": "input",
+					"dataSource": "Form.entity.childCode",
+					"dataSourceTypeHint": "text",
+					"top": 44,
+					"left": 140,
+					"width": 100,
+					"height": 24
+				},
+				"lblName": {
+					"type": "text",
+					"class": "label",
+					"top": 78,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ChildName"
+				},
+				"inpName": {
+					"type": "input",
+					"dataSource": "Form.entity.childName",
+					"dataSourceTypeHint": "text",
+					"top": 76,
+					"left": 140,
+					"width": 300,
+					"height": 24
+				},
+				"lblBirthday": {
+					"type": "text",
+					"class": "label",
+					"top": 110,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Birthday"
+				},
+				"inpBirthday": {
+					"type": "input",
+					"dataSource": "Form.entity.childBirthday",
+					"dataSourceTypeHint": "date",
+					"dateFormat": "systemShort blankIfNull",
+					"top": 108,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"lblGender": {
+					"type": "text",
+					"class": "label",
+					"top": 142,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Gender"
+				},
+				"inpGender": {
+					"type": "input",
+					"dataSource": "Form.entity.gender",
+					"dataSourceTypeHint": "text",
+					"top": 140,
+					"left": 140,
+					"width": 100,
+					"height": 24
+				},
+				"lblClass": {
+					"type": "text",
+					"class": "label",
+					"top": 174,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Class"
+				},
+				"ddClass": {
+					"type": "dropdown",
+					"dataSource": "Form.classSel",
+					"dataSourceTypeHint": "object",
+					"top": 172,
+					"left": 140,
+					"width": 180,
+					"height": 24
+				},
+				"lblEnrolled": {
+					"type": "text",
+					"class": "label",
+					"top": 206,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_EnrollmentDate"
+				},
+				"inpEnrolled": {
+					"type": "input",
+					"dataSource": "Form.entity.enrollmentDate",
+					"dataSourceTypeHint": "date",
+					"dateFormat": "systemShort blankIfNull",
+					"top": 204,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"sectionGuardians": {
+					"type": "text",
+					"class": "section",
+					"top": 244,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_Guardians"
+				},
+				"lblG1Name": {
+					"type": "text",
+					"class": "label",
+					"top": 276,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Guardian1"
+				},
+				"inpG1Name": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian1Name",
+					"dataSourceTypeHint": "text",
+					"top": 274,
+					"left": 140,
+					"width": 240,
+					"height": 24
+				},
+				"lblG1Birthday": {
+					"type": "text",
+					"class": "label",
+					"top": 308,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Birthday"
+				},
+				"inpG1Birthday": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian1Birthday",
+					"dataSourceTypeHint": "date",
+					"dateFormat": "systemShort blankIfNull",
+					"top": 306,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"lblG1Phone": {
+					"type": "text",
+					"class": "label",
+					"top": 340,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Phone"
+				},
+				"inpG1Phone": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian1Phone",
+					"dataSourceTypeHint": "text",
+					"top": 338,
+					"left": 140,
+					"width": 180,
+					"height": 24
+				},
+				"lblG1Mail": {
+					"type": "text",
+					"class": "label",
+					"top": 372,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Mail"
+				},
+				"inpG1Mail": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian1Mail",
+					"dataSourceTypeHint": "text",
+					"top": 370,
+					"left": 140,
+					"width": 300,
+					"height": 24
+				},
+				"lblG2Name": {
+					"type": "text",
+					"class": "label",
+					"top": 404,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Guardian2"
+				},
+				"inpG2Name": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian2Name",
+					"dataSourceTypeHint": "text",
+					"top": 402,
+					"left": 140,
+					"width": 240,
+					"height": 24
+				},
+				"lblG2Birthday": {
+					"type": "text",
+					"class": "label",
+					"top": 436,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Birthday"
+				},
+				"inpG2Birthday": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian2Birthday",
+					"dataSourceTypeHint": "date",
+					"dateFormat": "systemShort blankIfNull",
+					"top": 434,
+					"left": 140,
+					"width": 130,
+					"height": 24
+				},
+				"lblG2Phone": {
+					"type": "text",
+					"class": "label",
+					"top": 468,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Phone"
+				},
+				"inpG2Phone": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian2Phone",
+					"dataSourceTypeHint": "text",
+					"top": 466,
+					"left": 140,
+					"width": 180,
+					"height": 24
+				},
+				"lblG2Mail": {
+					"type": "text",
+					"class": "label",
+					"top": 500,
+					"left": 20,
+					"width": 110,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_Mail"
+				},
+				"inpG2Mail": {
+					"type": "input",
+					"dataSource": "Form.entity.guardian2Mail",
+					"dataSourceTypeHint": "text",
+					"top": 498,
+					"left": 140,
+					"width": 300,
+					"height": 24
+				},
+				"sectionPickup": {
+					"type": "text",
+					"class": "section",
+					"top": 538,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Section_Pickup"
+				},
+				"pickupText": {
+					"type": "input",
+					"dataSource": "Form.pickupText",
+					"dataSourceTypeHint": "text",
+					"top": 566,
+					"left": 20,
+					"width": 380,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"btnPickup": {
+					"type": "button",
+					"top": 562,
+					"left": 420,
+					"width": 130,
+					"height": 30,
+					"text": ":xliff:Button_Pickup",
+					"method": "ObjectMethods/btnPickup.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"auditText": {
+					"type": "input",
+					"dataSource": "Form.auditText",
+					"dataSourceTypeHint": "text",
+					"top": 598,
+					"left": 20,
+					"width": 420,
+					"height": 18,
+					"fontSize": 11,
+					"stroke": "#888888",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"btnCancel": {
+					"type": "button",
+					"top": 594,
+					"left": 460,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Cancel",
+					"action": "cancel"
+				},
+				"btnAccept": {
+					"type": "button",
+					"top": 594,
+					"left": 558,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Accept",
+					"method": "ObjectMethods/btnAccept.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,191 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 480,
+	"windowMinHeight": 430,
+	"windowMaxWidth": 480,
+	"windowMaxHeight": 430,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:App_Title",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"titleText": {
+					"type": "text",
+					"class": "title",
+					"top": 20,
+					"left": 20,
+					"width": 440,
+					"height": 40,
+					"text": ":xliff:App_Title"
+				},
+				"nurseryName": {
+					"type": "input",
+					"dataSource": "Form.nurseryName",
+					"dataSourceTypeHint": "text",
+					"class": "nurseryName",
+					"top": 66,
+					"left": 20,
+					"width": 440,
+					"height": 24,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"todayText": {
+					"type": "input",
+					"dataSource": "Form.todayText",
+					"dataSourceTypeHint": "text",
+					"class": "today",
+					"top": 94,
+					"left": 20,
+					"width": 440,
+					"height": 20,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"card1Title": {
+					"type": "text",
+					"class": "cardTitle",
+					"top": 136,
+					"left": 40,
+					"width": 300,
+					"height": 22,
+					"text": ":xliff:Home_CardChildren_Title"
+				},
+				"card1Desc": {
+					"type": "text",
+					"class": "cardDesc",
+					"top": 162,
+					"left": 40,
+					"width": 300,
+					"height": 40,
+					"text": ":xliff:Home_CardChildren_Desc"
+				},
+				"btnGo1": {
+					"type": "button",
+					"class": "primary",
+					"style": "flat",
+					"top": 164,
+					"left": 360,
+					"width": 90,
+					"height": 32,
+					"text": ":xliff:Button_Go",
+					"method": "ObjectMethods/btnChildren.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"rule1": {
+					"type": "line",
+					"top": 216,
+					"left": 40,
+					"width": 410,
+					"height": 1,
+					"stroke": "#d9d9d9",
+					"lineCap": "square"
+				},
+				"card2Title": {
+					"type": "text",
+					"class": "cardTitle",
+					"top": 232,
+					"left": 40,
+					"width": 300,
+					"height": 22,
+					"text": ":xliff:Home_CardAttendance_Title"
+				},
+				"card2Desc": {
+					"type": "text",
+					"class": "cardDesc",
+					"top": 258,
+					"left": 40,
+					"width": 300,
+					"height": 40,
+					"text": ":xliff:Home_CardAttendance_Desc"
+				},
+				"btnGo2": {
+					"type": "button",
+					"class": "primary",
+					"style": "flat",
+					"top": 260,
+					"left": 360,
+					"width": 90,
+					"height": 32,
+					"text": ":xliff:Button_Go",
+					"method": "ObjectMethods/btnAttendance.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"rule2": {
+					"type": "line",
+					"top": 312,
+					"left": 40,
+					"width": 410,
+					"height": 1,
+					"stroke": "#d9d9d9",
+					"lineCap": "square"
+				},
+				"card3Title": {
+					"type": "text",
+					"class": "cardTitle",
+					"top": 328,
+					"left": 40,
+					"width": 300,
+					"height": 22,
+					"text": ":xliff:Home_CardPickup_Title"
+				},
+				"card3Desc": {
+					"type": "text",
+					"class": "cardDesc",
+					"top": 354,
+					"left": 40,
+					"width": 300,
+					"height": 40,
+					"text": ":xliff:Home_CardPickup_Desc"
+				},
+				"btnGo3": {
+					"type": "button",
+					"class": "primary",
+					"style": "flat",
+					"top": 356,
+					"left": 360,
+					"width": 90,
+					"height": 32,
+					"text": ":xliff:Button_Go",
+					"method": "ObjectMethods/btnPickup.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"statusText": {
+					"type": "input",
+					"dataSource": "Form.statusText",
+					"dataSourceTypeHint": "text",
+					"class": "status",
+					"top": 404,
+					"left": 20,
+					"width": 440,
+					"height": 18,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				}
+			}
+		}
+	]
+}

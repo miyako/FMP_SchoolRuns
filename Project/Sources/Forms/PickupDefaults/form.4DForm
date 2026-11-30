@@ -1,0 +1,209 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 560,
+	"windowMinHeight": 470,
+	"windowMaxWidth": 560,
+	"windowMaxHeight": 470,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad"
+	],
+	"windowTitle": ":xliff:Title_PickupDefaults",
+	"method": "method.4dm",
+	"destination": "detailScreen",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"titleText": {
+					"type": "text",
+					"class": "header",
+					"top": 14,
+					"left": 20,
+					"width": 400,
+					"height": 24,
+					"text": ":xliff:Title_PickupDefaults"
+				},
+				"lblChild": {
+					"type": "text",
+					"class": "label",
+					"top": 52,
+					"left": 20,
+					"width": 70,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Field_ChildName"
+				},
+				"ddChild": {
+					"type": "dropdown",
+					"dataSource": "Form.childSel",
+					"dataSourceTypeHint": "object",
+					"top": 48,
+					"left": 100,
+					"width": 300,
+					"height": 24,
+					"method": "ObjectMethods/ddChild.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"sectionTime": {
+					"type": "text",
+					"class": "section",
+					"top": 92,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Pickup_TimeHeader"
+				},
+				"lblHour": {
+					"type": "text",
+					"class": "label",
+					"top": 124,
+					"left": 20,
+					"width": 70,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Pickup_Hour"
+				},
+				"ddHour": {
+					"type": "dropdown",
+					"dataSource": "Form.hourSel",
+					"dataSourceTypeHint": "object",
+					"top": 120,
+					"left": 100,
+					"width": 110,
+					"height": 24,
+					"method": "ObjectMethods/ddHour.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"lblMinute": {
+					"type": "text",
+					"class": "label",
+					"top": 124,
+					"left": 240,
+					"width": 70,
+					"height": 20,
+					"verticalAlign": "middle",
+					"text": ":xliff:Pickup_Minute"
+				},
+				"ddMinute": {
+					"type": "dropdown",
+					"dataSource": "Form.minSel",
+					"dataSourceTypeHint": "object",
+					"top": 120,
+					"left": 320,
+					"width": 110,
+					"height": 24,
+					"method": "ObjectMethods/ddMinute.4dm",
+					"events": [
+						"onClick"
+					]
+				},
+				"timePreview": {
+					"type": "input",
+					"dataSource": "Form.timePreview",
+					"dataSourceTypeHint": "text",
+					"class": "bigValue",
+					"top": 158,
+					"left": 100,
+					"width": 330,
+					"height": 30,
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true
+				},
+				"sectionPerson": {
+					"type": "text",
+					"class": "section",
+					"top": 204,
+					"left": 20,
+					"width": 300,
+					"height": 20,
+					"text": ":xliff:Pickup_PersonHeader"
+				},
+				"rbPerson0": {
+					"type": "radio",
+					"text": ":xliff:Pickup_Mother",
+					"radioGroup": "pickupPerson",
+					"dataSource": "Form.person0",
+					"top": 236,
+					"left": 100,
+					"width": 220,
+					"height": 22
+				},
+				"rbPerson1": {
+					"type": "radio",
+					"text": ":xliff:Pickup_Father",
+					"radioGroup": "pickupPerson",
+					"dataSource": "Form.person1",
+					"top": 264,
+					"left": 100,
+					"width": 220,
+					"height": 22
+				},
+				"rbPerson2": {
+					"type": "radio",
+					"text": ":xliff:Pickup_Grandfather",
+					"radioGroup": "pickupPerson",
+					"dataSource": "Form.person2",
+					"top": 292,
+					"left": 100,
+					"width": 220,
+					"height": 22
+				},
+				"rbPerson3": {
+					"type": "radio",
+					"text": ":xliff:Pickup_Grandmother",
+					"radioGroup": "pickupPerson",
+					"dataSource": "Form.person3",
+					"top": 320,
+					"left": 100,
+					"width": 220,
+					"height": 22
+				},
+				"rbPerson4": {
+					"type": "radio",
+					"text": ":xliff:Pickup_Other",
+					"radioGroup": "pickupPerson",
+					"dataSource": "Form.person4",
+					"top": 348,
+					"left": 100,
+					"width": 220,
+					"height": 22
+				},
+				"btnCancel": {
+					"type": "button",
+					"top": 408,
+					"left": 340,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Cancel",
+					"action": "cancel"
+				},
+				"btnAccept": {
+					"type": "button",
+					"top": 408,
+					"left": 440,
+					"width": 90,
+					"height": 28,
+					"text": ":xliff:Button_Register",
+					"method": "ObjectMethods/btnAccept.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}

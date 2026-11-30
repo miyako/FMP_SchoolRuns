@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file datatype="plaintext" original="fields" source-language="en" target-language="en">
+		<body>
+			<trans-unit id="Field_ChildCode" resname="Field_ChildCode">
+				<source>Code</source>
+				<target>Code</target>
+			</trans-unit>
+			<trans-unit id="Field_ChildName" resname="Field_ChildName">
+				<source>Name</source>
+				<target>Name</target>
+			</trans-unit>
+			<trans-unit id="Field_Age" resname="Field_Age">
+				<source>Age</source>
+				<target>Age</target>
+			</trans-unit>
+			<trans-unit id="Field_Gender" resname="Field_Gender">
+				<source>Gender</source>
+				<target>Gender</target>
+			</trans-unit>
+			<trans-unit id="Field_Class" resname="Field_Class">
+				<source>Class</source>
+				<target>Class</target>
+			</trans-unit>
+			<trans-unit id="Field_ClassCode" resname="Field_ClassCode">
+				<source>Code</source>
+				<target>Code</target>
+			</trans-unit>
+			<trans-unit id="Field_ClassName" resname="Field_ClassName">
+				<source>Name</source>
+				<target>Name</target>
+			</trans-unit>
+			<trans-unit id="Field_ChildCount" resname="Field_ChildCount">
+				<source>Children</source>
+				<target>Children</target>
+			</trans-unit>
+			<trans-unit id="Field_Birthday" resname="Field_Birthday">
+				<source>Birthday</source>
+				<target>Birthday</target>
+			</trans-unit>
+			<trans-unit id="Field_EnrollmentDate" resname="Field_EnrollmentDate">
+				<source>Enrolled</source>
+				<target>Enrolled</target>
+			</trans-unit>
+			<trans-unit id="Field_Phone" resname="Field_Phone">
+				<source>Phone</source>
+				<target>Phone</target>
+			</trans-unit>
+			<trans-unit id="Field_Mail" resname="Field_Mail">
+				<source>E-mail</source>
+				<target>E-mail</target>
+			</trans-unit>
+			<trans-unit id="Field_Guardian1" resname="Field_Guardian1">
+				<source>Guardian 1</source>
+				<target>Guardian 1</target>
+			</trans-unit>
+			<trans-unit id="Field_Guardian2" resname="Field_Guardian2">
+				<source>Guardian 2</source>
+				<target>Guardian 2</target>
+			</trans-unit>
+			<trans-unit id="Field_PickupPerson" resname="Field_PickupPerson">
+				<source>Pickup person</source>
+				<target>Pickup person</target>
+			</trans-unit>
+			<trans-unit id="Field_PickupTime" resname="Field_PickupTime">
+				<source>Pickup time</source>
+				<target>Pickup time</target>
+			</trans-unit>
+			<trans-unit id="Field_PickupPlanned" resname="Field_PickupPlanned">
+				<source>Planned pickup</source>
+				<target>Planned pickup</target>
+			</trans-unit>
+			<trans-unit id="Field_Date" resname="Field_Date">
+				<source>Date</source>
+				<target>Date</target>
+			</trans-unit>
+			<trans-unit id="Field_Status" resname="Field_Status">
+				<source>Status</source>
+				<target>Status</target>
+			</trans-unit>
+			<trans-unit id="Field_ArrivalTime" resname="Field_ArrivalTime">
+				<source>Arrival</source>
+				<target>Arrival</target>
+			</trans-unit>
+			<trans-unit id="Field_DepartureTime" resname="Field_DepartureTime">
+				<source>Departure</source>
+				<target>Departure</target>
+			</trans-unit>
+			<trans-unit id="Field_Condition" resname="Field_Condition">
+				<source>Condition</source>
+				<target>Condition</target>
+			</trans-unit>
+			<trans-unit id="Field_Temperature" resname="Field_Temperature">
+				<source>Temp.</source>
+				<target>Temp.</target>
+			</trans-unit>
+			<trans-unit id="Field_Breakfast" resname="Field_Breakfast">
+				<source>Breakfast</source>
+				<target>Breakfast</target>
+			</trans-unit>
+			<trans-unit id="Field_BowelMovement" resname="Field_BowelMovement">
+				<source>Bowel</source>
+				<target>Bowel</target>
+			</trans-unit>
+			<trans-unit id="Field_Notes" resname="Field_Notes">
+				<source>Notes</source>
+				<target>Notes</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
