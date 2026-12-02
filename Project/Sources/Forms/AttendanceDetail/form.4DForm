@@ -43,7 +43,8 @@
 					"height": 24,
 					"enterable": false,
 					"borderStyle": "none",
-					"hideFocusRing": true
+					"hideFocusRing": true,
+					"multiline": "no"
 				},
 				"lblDate": {
 					"type": "text",
@@ -200,7 +201,7 @@
 				"inpTemperature": {
 					"type": "input",
 					"dataSource": "Form.entity.temperature",
-					"dataSourceTypeHint": "real",
+					"dataSourceTypeHint": "number",
 					"numberFormat": "0.0",
 					"top": 388,
 					"left": 140,
@@ -271,7 +272,8 @@
 					"top": 518,
 					"left": 140,
 					"width": 200,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblPickupTime": {
 					"type": "text",

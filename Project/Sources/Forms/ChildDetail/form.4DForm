@@ -49,7 +49,8 @@
 					"top": 44,
 					"left": 140,
 					"width": 100,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblName": {
 					"type": "text",
@@ -68,7 +69,8 @@
 					"top": 76,
 					"left": 140,
 					"width": 300,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblBirthday": {
 					"type": "text",
@@ -107,7 +109,8 @@
 					"top": 140,
 					"left": 140,
 					"width": 100,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblClass": {
 					"type": "text",
@@ -174,7 +177,8 @@
 					"top": 274,
 					"left": 140,
 					"width": 240,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblG1Birthday": {
 					"type": "text",
@@ -213,7 +217,8 @@
 					"top": 338,
 					"left": 140,
 					"width": 180,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblG1Mail": {
 					"type": "text",
@@ -232,7 +237,8 @@
 					"top": 370,
 					"left": 140,
 					"width": 300,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblG2Name": {
 					"type": "text",
@@ -251,7 +257,8 @@
 					"top": 402,
 					"left": 140,
 					"width": 240,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblG2Birthday": {
 					"type": "text",
@@ -290,7 +297,8 @@
 					"top": 466,
 					"left": 140,
 					"width": 180,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"lblG2Mail": {
 					"type": "text",
@@ -309,7 +317,8 @@
 					"top": 498,
 					"left": 140,
 					"width": 300,
-					"height": 24
+					"height": 24,
+					"multiline": "no"
 				},
 				"sectionPickup": {
 					"type": "text",
