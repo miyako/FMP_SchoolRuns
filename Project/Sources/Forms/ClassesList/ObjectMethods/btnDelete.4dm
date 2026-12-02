@@ -9,7 +9,8 @@ If (FORM Event.code=On Clicked)
 		return
 	End if
 	$class:=Form.currentClass
-	If (Not(CONFIRM(Replace string(Localized string("Alert_DeleteClass"); "{1}"; $class.className))))
+	CONFIRM(Replace string(Localized string("Alert_DeleteClass"); "{1}"; $class.className))
+	If (OK#1)
 		return
 	End if
 	$status:=$class.drop()

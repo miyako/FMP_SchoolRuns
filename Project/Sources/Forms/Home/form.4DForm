@@ -6,11 +6,11 @@
 	"windowSizingX": "fixed",
 	"windowSizingY": "fixed",
 	"windowMinWidth": 480,
-	"windowMinHeight": 430,
+	"windowMinHeight": 442,
 	"windowMaxWidth": 480,
-	"windowMaxHeight": 430,
-	"rightMargin": 0,
-	"bottomMargin": 0,
+	"windowMaxHeight": 442,
+	"rightMargin": 20,
+	"bottomMargin": 20,
 	"events": [
 		"onLoad"
 	],

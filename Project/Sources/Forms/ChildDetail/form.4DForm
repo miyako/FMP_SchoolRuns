@@ -5,12 +5,12 @@
 	},
 	"windowSizingX": "fixed",
 	"windowSizingY": "fixed",
-	"windowMinWidth": 660,
-	"windowMinHeight": 640,
-	"windowMaxWidth": 660,
-	"windowMaxHeight": 640,
-	"rightMargin": 0,
-	"bottomMargin": 0,
+	"windowMinWidth": 668,
+	"windowMinHeight": 642,
+	"windowMaxWidth": 668,
+	"windowMaxHeight": 642,
+	"rightMargin": 20,
+	"bottomMargin": 20,
 	"events": [
 		"onLoad"
 	],

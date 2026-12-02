@@ -8,7 +8,8 @@ If (FORM Event.code=On Clicked)
 		return
 	End if
 	$record:=Form.currentRecord
-	If (Not(CONFIRM(Replace string(Localized string("Alert_DeleteRecord"); "{1}"; $record.child.childName))))
+	CONFIRM(Replace string(Localized string("Alert_DeleteRecord"); "{1}"; $record.child.childName))
+	If (OK#1)
 		return
 	End if
 	$status:=$record.drop()

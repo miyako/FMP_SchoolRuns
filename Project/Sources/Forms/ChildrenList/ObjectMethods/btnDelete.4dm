@@ -9,7 +9,8 @@ If (FORM Event.code=On Clicked)
 		return
 	End if
 	$child:=Form.currentChild
-	If (Not(CONFIRM(Replace string(Localized string("Alert_DeleteChild"); "{1}"; $child.childName))))
+	CONFIRM(Replace string(Localized string("Alert_DeleteChild"); "{1}"; $child.childName))
+	If (OK#1)
 		return
 	End if
 	$status:=$child.drop()
